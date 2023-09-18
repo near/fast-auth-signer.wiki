@@ -9,6 +9,7 @@ Two pieces of info are vital. The first, is what kind of device, browser, and OS
 When you select "add issue" from the top of the GitHub page, please select the Defect template.
 
 Following is a copy of the "template" for the defect. Please delete sections you don't use.
+
 --------------------------------------
 
 **Describe the bug**
