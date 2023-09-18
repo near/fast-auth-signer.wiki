@@ -10,7 +10,7 @@ When you select "add issue" from the top of the GitHub page, please select the D
 
 Following is a copy of the "template" for the defect. Please delete sections you don't use.
 
-**[Create New Defect](https://github.com/near/fast-auth-signer/issues/new?assignees=&labels=Emerging+Tech%2C+Near+BOS&projects=&template=issue-template.md&title=)**
+**[Create New Defect](https://github.com/near/fast-auth-signer/issues/new?assignees=&labels=bug%2C+Emerging+Tech%2C+Near+BOS&projects=&template=bug-defect-problem.md&title=%5BDefect%5D+)**
 
 ***
 
